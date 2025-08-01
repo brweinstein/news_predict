@@ -1,0 +1,14 @@
+{
+  "data/raw": {
+    "raw_analyst_ratings.csv": ["Unnamed: 0", "headline", "url", "publisher", "date", "stock"],
+    "raw_partner_headlines.csv": ["Unnamed: 0", "headline", "url", "publisher", "date", "stock"],
+    "AAPL_prices.csv": ["Datetime", "Open", "High", "Low", "Close", "Volume", "Dividends", "Stock Splits"],
+    "GMD.csv": ["countryname", "ISO3", "id", "year", "nGDP", "rGDP", "nGDP_USD", "cons_USD", "inv_USD", "finv_USD", "imports_USD", "exports_USD"],
+    "ticker_metadata.csv": ["Symbol", "Name", "Last Sale", "Net Change", "% Change", "Market Cap", "Country", "IPO Year", "Volume", "Sector", "Industry"]
+  },
+  "data/processed": {
+    "labels.csv": ["timestamp", "label"],
+    "features.csv": ["sentiment", "volatility", "momentum"],
+    "sentiment_scores.csv": ["headline", "compound", "pos", "neg", "neu"]
+  }
+}

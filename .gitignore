@@ -1,0 +1,7 @@
+# Ignore all contents in data/
+data/*
+venv310/*
+
+# But keep the folder structure
+!data/.gitkeep
+
